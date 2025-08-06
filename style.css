@@ -1,0 +1,278 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+html{
+    scroll-behavior: smooth;
+    
+}
+::-webkit-scrollbar{
+    width: 5px;
+    background-color: rgb(40, 146, 146);
+}
+::-webkit-scrollbar-thumb{
+    width: 1px;
+    background-color:rgb(33, 235, 235);
+}
+
+body{
+    background-color: black;
+    color: white;
+}
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.rocket{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    transform: rotate(-45deg);
+    animation: rocket 0.4s linear infinite alternate;
+}
+@keyframes rocket{
+    from{
+        transform: translateY(0) rotate(-45deg);
+    }to{
+        transform: translateY(-20px) rotate(-45deg);
+    }
+}
+
+.navbar{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+.manu-items{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    align-items: center;
+    
+}
+.manu-items a{
+    color: white;
+    text-decoration: none;
+}
+
+
+.navbar h2{
+
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+color: rgb(104, 235, 191);
+}
+.hero h3{
+color: rgb(104, 235, 191);
+font-size: 22px;
+padding: 0.5rem;
+}
+.hero h4{
+    color: rgb(104, 235, 191);
+    font-size: 18px;
+    padding: 0.5rem;
+}
+.hero h1{
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    padding: 0.5rem;
+}
+.hero p{
+    font-size: 15px;
+    padding: 0.5rem;
+
+}
+.herosection{
+    margin: 8rem;
+   justify-content: center;
+   text-align:center ;
+   font-family: Georgia, 'Times New Roman', Times, serif ;
+   padding: 0.5rem;
+}
+.Iconsection{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: rgb(104, 235, 191);
+    padding: 0.5rem;
+}
+.about-me{
+    display: flex;
+    width: 80%;
+    gap: 2rem;
+    margin: auto;
+    align-items: center;
+   
+}
+.a-image{
+    width: 30%;
+    position: relative;
+    
+}
+.a-image img{
+     border-radius: 15% 55% 62% 28%/64% 33% 67% 36%;
+
+}
+.a-text{
+    width: 70%;
+}
+.blob{
+    width: 103%;
+    height: 103%;
+    border-radius: 15% 55% 62% 28%/64% 33% 67% 36%;
+    background-color: rgb(104, 235, 191);
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    animation: rotate 6s linear infinite;
+    border: 0.5rem solid rgb(3, 61, 61);
+}
+
+@keyframes rotate{
+    from{
+        transform:translate(-50%,-50%) rotate(0);
+    }
+    to{
+        transform:translate(-50%,-50%) rotate(360deg);
+    }
+
+}
+.line{
+
+    width: 15%;
+    height: 2px;
+    background-color: white;
+}
+.aboutheader{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.list{
+    display: none;
+}
+.Me-header{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin: 2rem;
+    padding: 1rem;
+
+}
+.Me-tech{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    gap: 2rem;
+  
+    flex-wrap: wrap;
+}
+.me-card{
+    padding: 0.5rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    width: 30%;
+    background-color:rgb(43, 42, 42);
+      border-radius: 8px;
+}
+form{
+   width: 50%;
+   margin: auto;
+   display: flex;
+   flex-direction: column;
+  justify-content: center;
+   
+   
+}
+input,textarea{
+    width: 100%;
+    padding: 0.5rem;
+    margin: 0.5rem auto;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    background-color: transparent;
+    
+}
+input:focus,textarea:focus{
+box-shadow:rgb(94, 233, 233) 0px 6px 12px -2px,rgb(94, 233, 233) 0px 3px 7px -3px;
+}
+.Contact{
+    height: 35px;
+    border-radius: 10px;
+    background-color:  rgb(56, 236, 176);
+}
+
+@media (max-width:800px){
+    .me-card{
+        width:100%;
+    }
+}
+@media (max-width:700px){
+    .manu-items{
+        display: none;
+    }
+.list{
+    display: block
+}
+.hero h1{
+    font-size: 30px ;
+
+}
+.hero p{
+    font-size: 10px ;
+}
+.hero h3{
+    font-size: 20px;
+}
+.hero h4{
+    font-size:15px ;
+}
+.Iconsection{
+    font-size:20px ;
+}
+.aboutheader{
+    font-size: 15px;
+}
+
+}
+@media (max-width:600px)
+{
+    .about-me{
+        flex-direction: column;
+    }
+    .a-image{
+        width: 55% ;
+        
+    }
+    .a-text{
+        width: 55%;
+    }
+    .a-text{
+        width: 95%;
+    }
+       form{
+        width: 80% ;
+    }
+}
+
+@media (max-width:500px){
+    .me-card{
+        width: 100%;
+    }
+    
+}
+
+
+
